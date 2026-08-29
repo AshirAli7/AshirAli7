@@ -12,7 +12,6 @@ I am a Software Engineering student focused on building efficient software, expl
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 **Development & Tools:**
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -24,7 +23,13 @@ I am a Software Engineering student focused on building efficient software, expl
 
 ### 🚀 Projects & Coursework
 
-* 📌 **Project Name** — Add a short 1-line description of a project or lab task you have built.
+* 📌 🎮 Tic-Tac-Toe Game — A classic turn-based 2-player interactive game implemented in C++ featuring game-state detection and winning logic.
+
+🧩 Tetris Game — A responsive 2D grid-based Tetris clone featuring falling block physics, score tracking, line clearing, and game-over handling.
+
+📚 Library Management System — An object-oriented management tool for handling book inventories, tracking borrowing records, and managing student user profiles.
+
+⌚ Personal Health Tracker App — An IoT health monitoring app that syncs real-time telemetry data (heart rate, step counts, and activity) from smart wearables to an intuitive mobile dashboard.
 
 ---
 
@@ -39,5 +44,4 @@ I am a Software Engineering student focused on building efficient software, expl
 
 ### 📫 Connect With Me
 
-* 💼 **LinkedIn:** [Your LinkedIn Link Here]
-* 📧 **Email:** [Your Email Address Here]
+* 📧 **Email:** [muhamadashir12@gmail]
